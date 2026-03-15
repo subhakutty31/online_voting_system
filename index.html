@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <div class="vote-container">
+        <h1>🗳️ Online Voting System</h1>
+        <p>Select your candidate</p>
+
+        <form id="voteForm">
+            <label class="candidate">
+                <input type="radio" name="vote" value="Candidate A">
+                <span>Candidate A</span>
+            </label>
+
+            <label class="candidate">
+                <input type="radio" name="vote" value="Candidate B">
+                <span>Candidate B</span>
+            </label>
+
+            <label class="candidate">
+                <input type="radio" name="vote" value="Candidate C">
+                <span>Candidate C</span>
+            </label>
+
+            <button type="submit">Submit Vote</button>
+        </form>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
